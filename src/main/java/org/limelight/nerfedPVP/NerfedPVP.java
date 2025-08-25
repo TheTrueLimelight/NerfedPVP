@@ -39,7 +39,7 @@ public final class NerfedPVP extends JavaPlugin implements Listener {
         FileConfiguration config = this.getConfig();
 
         //If the config hasn't been set before then set it
-        if (config.getDouble("pvpMultiplier") == 0.0){
+        if (config.getKeys(true).isEmpty()){
             config.set("pvpMultiplier",1.0);
             saveConfig();
         }
